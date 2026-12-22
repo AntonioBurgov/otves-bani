@@ -35,7 +35,7 @@
 <header class="top"><div class="wrap rail">
   <a class="skip-link" href="#main">Към съдържанието</a>
   <a href="#top" class="brand" aria-label="Отвес, начало"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14M12 3v10"/><path d="M12 13l3.2 4.2L12 22l-3.2-4.8Z"/></svg>Отвес</a>
-  <nav id="links" aria-label="Страницата"><a href="#compare">Преди и след</a><a href="#services">Услуги</a><a href="#days">Графикът</a><a href="#team">Бригади</a><a href="#faq">Въпроси</a></nav>
+  <nav id="links" aria-label="Страницата"><a href="#compare">Преди и след</a><a href="#services">Услуги</a><a href="#price">Калкулатор</a><a href="#days">Графикът</a><a href="#team">Бригади</a><a href="#faq">Въпроси</a></nav>
   <a href="#booking" class="cta">Запиши оглед</a>
   <button id="menu" type="button" aria-controls="links" aria-expanded="false">Меню</button>
 </div></header>
@@ -84,6 +84,27 @@
     </div>
     <figure><img loading="lazy" src="assets/img/svc-full.webp" width="1200" height="900" alt="Баня с душ кабина, стъклени стени и шкаф с мивка"></figure>
   </div>
+</div></section>
+
+<section class="sec" id="price"><div class="wrap rail">
+  <div class="head"><div><p class="kicker">Калкулатор</p><h2>Сметни ремонта,<br>преди да ни звъннеш.</h2></div><p>Смята по цените отгоре. Точната сума идва до 48 часа след огледа.</p></div>
+  <div class="calc" data-assumed>
+    <form id="calc">
+      <fieldset class="jobs"><legend>Какво ще правим?</legend><div></div></fieldset>
+      <div class="size"><label for="area"></label><output for="area"></output><input id="area" type="range"><p aria-hidden="true"><span></span><span></span></p></div>
+      <fieldset class="extras"><legend>Нещо допълнително?</legend><div></div></fieldset>
+    </form>
+    <div class="bill" id="bill">
+      <h3>Ориентировъчна цена</h3>
+      <p class="sum">от 4 550 €</p>
+      <ul></ul>
+      <dl><div><dt>Срок</dt><dd id="bill-days">18 работни дни</dd></div><div><dt>Капаро, 30 %</dt><dd id="bill-deposit">1 365 €</dd></div></dl>
+      <p class="fine">За труд, без плочките и санитарията.</p>
+      <a class="cta" href="#booking" data-book-service="visit">Запиши оглед с тази сметка</a>
+    </div>
+    <p id="bill-say" class="unseen" role="status"></p>
+  </div>
+  <noscript>Включи JavaScript, за да сметнеш друга баня.</noscript>
 </div></section>
 
 <section class="sec" id="days"><div class="wrap rail">
@@ -173,10 +194,10 @@
   <p class="credit">Демо · Elunex · Снимки: Pexels</p>
 </div></footer>
 
-<div class="dock"><a href="#services">Цени</a><a class="cta" href="#booking">Запиши оглед</a></div>
+<div class="dock"><a href="#price">Сметни цената</a><a class="cta" href="#booking">Запиши оглед</a></div>
 
 <script src="assets/js/config.js"></script><script src="assets/js/booking-core.js"></script><script src="assets/js/booking-api.js"></script>
 <script src="assets/js/hero-frames.js"></script><script src="assets/js/hero-scrub.js"></script><script src="assets/js/hero-steps.js"></script>
-<script src="assets/js/booking-ui.js"></script><script src="assets/js/site.js"></script>
+<script src="assets/js/booking-ui.js"></script><script src="assets/js/price-core.js"></script><script src="assets/js/price-ui.js"></script><script src="assets/js/site.js"></script>
 </body>
 </html>

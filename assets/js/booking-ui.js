@@ -28,6 +28,7 @@ window.BookingUI = {
     let barber = 'any';
     let date = '';
     let time = '';
+    let estimate = '';     // the price calculator's result, carried into the note (data-book-note)
     let want = null;       // { date, time } to select if it is still free
     let first = null;      // the shop's first free slot, shown in the hero
     let data = null;       // { now, from, days, busy } from the api
@@ -89,6 +90,7 @@ window.BookingUI = {
       if (choice.slot) date = choice.slot.date;
       service = choice.service || service;
       barber = choice.barber || barber;
+      if (choice.note) estimate = choice.note;
       last = null;
       if (data && Date.now() - loadedAt < FRESH) render(); else await load();
     }
@@ -150,7 +152,7 @@ window.BookingUI = {
         </div>
         <aside>
           <img id="face" width="800" height="898" alt="" hidden>
-          <div id="summary" aria-live="polite"><b></b><p></p><p class="when"></p></div>
+          <div id="summary" aria-live="polite"><b></b><p></p><p class="when"></p><p class="estimate"></p></div>
           <button type="button" id="quick" class="cta"></button>
           <form hidden novalidate>
             <label>Име<input name="name" autocomplete="name" maxlength="100" required></label>
@@ -167,6 +169,8 @@ window.BookingUI = {
       const form = root.querySelector('form');
       const submit = form.querySelector('.cta');
       const err = $('#error');
+      form.elements.note.value = estimate;
+      $('#summary .estimate').textContent = estimate;
       let days;
       let next;
       let week;
@@ -291,6 +295,7 @@ window.BookingUI = {
 
     function confirmed(b) {
       last = b;
+      estimate = '';
       const hash = `#cancel=${[b.cancel.barber, b.cancel.id, b.cancel.token].join('.')}`;
       const ics = core.buildIcs({
         uid: `${b.id}@shop.example`, startMs: b.startMs, endMs: b.endMs, title: `${demo ? 'Демо · ' : ''}${config.shopName} · ${b.serviceName} · ${b.barberName}`,
@@ -351,7 +356,7 @@ window.BookingUI = {
     document.addEventListener('click', (e) => {
       const a = e.target.closest('a[href="#booking"]');
       if (!a || pending) return;
-      const { bookService, bookBarber } = a.dataset;
+      const { bookService, bookBarber, bookNote } = a.dataset;
       if (a === chip && !last && first) {
         // the hero's free slot: everything is chosen, so a phone goes straight to name and phone
         open({ service: config.services[0].id, barber: 'any', slot: first }).then(() => { if (time && small()) setTimeout(toCard); });
@@ -359,7 +364,7 @@ window.BookingUI = {
         e.preventDefault();
         openWith(bookBarber);
       } else if (bookService) {
-        open({ service: bookService });
+        open({ service: bookService, note: bookNote });
       }
     });
     addEventListener('hashchange', (e) => {
