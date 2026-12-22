@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="bg" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<title>Отвес: ремонт на бани в Пловдив за 18 дни</title>
+<meta name="description" content="Цялостен ремонт на баня в Пловдив за 18 работни дни, от 3 900 €. Безплатен оглед, оферта до 48 часа, 5 години гаранция за течове.">
+<!-- A made-up company: keep it out of search engines. Delete this line for a real client. -->
+<meta name="robots" content="noindex">
+<meta name="page-type" content="service"><meta name="site-kind" content="other">
+<meta name="theme-color" content="#f4f2ee">
+<meta property="og:type" content="website"><meta property="og:locale" content="bg_BG">
+<meta property="og:title" content="Отвес: ремонт на бани в Пловдив">
+<meta property="og:description" content="Баня за 18 дни. Безплатен оглед, оферта до 48 часа.">
+<meta property="og:url" content="https://antonioburgov.github.io/otves-bani/">
+<meta property="og:image" content="https://antonioburgov.github.io/otves-bani/assets/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- The Google script's /exec address (see references/booking.md in the skill). Empty = demo calendar, nothing is sent. -->
+<meta name="booking-endpoint" content="">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/intertight-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css"><link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/moments/picture-develops/moment.css">
+<link rel="stylesheet" href="assets/css/hero.css"><link rel="stylesheet" href="assets/css/booking.css"><link rel="stylesheet" href="assets/css/page.css">
+<script type="module" src="assets/system.js"></script><script type="module" src="assets/motion/motion.js"></script>
+</head>
+<body>
+<!-- Layout from the Framer renovation templates (Rebuild, Renovique, Blackstone, Refit): a light grotesk at large sizes,
+     a dot kicker over every heading with its note on the right, panels with round corners set in from the page edge,
+     a before/after drag slider, a services list that opens beside a photo, numbered process tiles, a dark panel of
+     numbered promises, crew cards, areas served as chips, questions as two columns of pills.
+     Colours: warm limestone, graphite, a brass accent. Taste: service page, moment picture-develops (#promise).
+     Hero: the client's scroll video (scroll-hero-site). -->
+<header class="top"><div class="wrap rail">
+  <a class="skip-link" href="#main">Към съдържанието</a>
+  <a href="#top" class="brand" aria-label="Отвес, начало"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14M12 3v10"/><path d="M12 13l3.2 4.2L12 22l-3.2-4.8Z"/></svg>Отвес</a>
+  <nav id="links" aria-label="Страницата"><a href="#compare">Преди и след</a><a href="#services">Услуги</a><a href="#days">Графикът</a><a href="#team">Бригади</a><a href="#faq">Въпроси</a></nav>
+  <a href="#booking" class="cta">Запиши оглед</a>
+  <button id="menu" type="button" aria-controls="links" aria-expanded="false">Меню</button>
+</div></header>
+
+<main id="main">
+<section id="top" class="hero" data-enter>
+  <div class="scene">
+    <picture><source media="(max-width:600px)" srcset="assets/img/hero-poster-m.webp"><img data-hero-poster src="assets/img/hero-poster.webp" alt="Баня с голи стени и тръби, преди ремонта" fetchpriority="high"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="wrap rail scene-body">
+      <h1 class="label">Ремонт на бани · Пловдив</h1>
+      <div class="beats">
+        <p>Голи<br>стени.</p>
+        <p>Плочка<br><em>по плочка.</em></p>
+        <p>Баня<br><em>за 18 дни.</em></p>
+      </div>
+      <p class="sub">Огледът е безплатен. Офертата идва до 48 часа.</p>
+      <div class="actions"><a class="cta" href="#booking">Запиши оглед</a><a class="ghost" href="#services">Виж цените</a></div>
+    </div>
+    <div class="wrap rail base"><a data-next-slot href="#booking">Виж свободните дати</a></div>
+  </div>
+</section>
+
+<section class="sec" id="compare"><div class="wrap rail">
+  <div class="head"><div><p class="kicker">Преди и след</p><h2>От голи стени<br>до готова баня.</h2></div><p>Една и съща баня, 18 работни дни разлика. Плъзни чертата и виж и двете.</p></div>
+  <div class="ba" style="--cut: 50%">
+    <img src="assets/img/after.webp" width="1600" height="900" loading="lazy" alt="Готовата баня: плочки, тоалетна, огледало със светлина и месингова лира">
+    <img class="ba-before" src="assets/img/before.webp" width="1600" height="900" loading="lazy" alt="Същата баня преди ремонта: голи стени, тръби и статив">
+    <span class="ba-line" aria-hidden="true"><i></i></span>
+    <span class="tag tag--l" aria-hidden="true">Ден 1</span><span class="tag tag--r" aria-hidden="true">Ден 18</span>
+    <input id="cut" type="range" min="0" max="100" value="50">
+  </div>
+  <div class="facts"><label for="cut">Плъзни, за да сравниш</label><ul data-assumed><li>Безплатен оглед</li><li>Оферта до 48 часа</li><li>5 години гаранция за течове</li></ul></div>
+</div></section>
+
+<section class="sec" id="services"><div class="wrap rail">
+  <div class="head"><div><p class="kicker">Услуги и цени</p><h2>Каквото банята ти<br>иска, без изненади.</h2></div><p>Цените са с труда, без плочките и санитарията: тях избираш ти.</p></div>
+  <div class="svc">
+    <div class="svc-list" data-assumed>
+      <details name="svc" open><summary><span>Цялостен ремонт</span><b>от 3 900 €</b></summary><p>Събаряме до тухла и правим всичко наново: ВиК, хидроизолация, плочки, санитария, осветление. Баня до 4 м² от 3 900 €, до 6 м² от 5 200 €. Около 18 работни дни.</p></details>
+      <details name="svc"><summary><span>Душ вместо вана</span><b>от 1 400 €</b></summary><p>Махаме ваната и правим душ на нивото на пода с отводнителен канал и стъкло. 5–6 работни дни.</p></details>
+      <details name="svc"><summary><span>Отделна тоалетна</span><b>от 1 900 €</b></summary><p>Казанче за вграждане, плочки, мивка и осветление. 7–8 работни дни.</p></details>
+      <details name="svc"><summary><span>Само плочки</span><b>38 € / м²</b></summary><p>Подготвяме основата и редим по план, одобрен от теб на хартия. Фугата е включена.</p></details>
+      <details name="svc"><summary><span>Нова ВиК инсталация</span><b>от 650 €</b></summary><p>Нови тръби за вода и канал от щранга до всяка точка, с тест под налягане.</p></details>
+      <a class="cta" href="#booking" data-book-service="visit">Запиши безплатен оглед</a>
+    </div>
+    <figure><img loading="lazy" src="assets/img/svc-full.webp" width="1200" height="900" alt="Баня с душ кабина, стъклени стени и шкаф с мивка"></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="days"><div class="wrap rail">
+  <div class="head"><div><p class="kicker">Графикът</p><h2>18 дни,<br>ден по ден.</h2></div><p>Графикът е в договора. Всеки петък пращаме снимки на свършеното.</p></div>
+  <ol class="steps" data-assumed>
+    <li class="s-dark"><span>01</span><div><b>Дни 1–2</b><h3>Събаряне и ВиК</h3><p>Махаме старите плочки, вана и тоалетна. Слагаме нови тръби.</p></div></li>
+    <li class="s-photo"><img loading="lazy" src="assets/img/d-seal.webp" width="1600" height="900" alt="Майстори нанасят сива хидроизолация по стените"><span>02</span><div><b>Дни 3–4</b><h3>Хидроизолация</h3><p>Два слоя, после 24 часа под вода.</p></div></li>
+    <li><span>03</span><div><b>Дни 5–11</b><h3>Плочки</h3><p>По план, одобрен от теб, фуга до фуга.</p></div></li>
+    <li class="s-photo"><img loading="lazy" src="assets/img/d-fit.webp" width="1600" height="900" alt="Майстори монтират шкаф с мивка и огледало"><span>04</span><div><b>Дни 12–16</b><h3>Монтаж</h3><p>Мивка, тоалетна, душ, огледало, лира.</p></div></li>
+    <li><span>05</span><div><b>Дни 17–18</b><h3>Предаване</h3><p>Пускаме водата пред теб и подписваме гаранцията.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec dark" id="promise"><div class="wrap rail">
+  <div class="pr-left">
+    <p class="kicker">Какво е в цената</p>
+    <h2>Плочките се виждат. Останалото е наша грижа.</h2>
+    <figure data-moment="picture-develops"><img loading="lazy" src="assets/img/guarantee.webp" width="1200" height="1000" alt="Месингова дръжка на стъклената врата на душа и мраморни плочки"></figure>
+  </div>
+  <ol class="nums">
+    <li><span>01</span><div><h3>Доставка</h3><p>Купуваме и носим плочките и санитарията, която избереш. Касовите бележки са твои.</p></div></li>
+    <li><span>02</span><div><h3>Боклукът</h3><p>Изнасяме и извозваме всичко. Стълбището остава чисто.</p></div></li>
+    <li><span>03</span><div><h3>Тест за течове</h3><p>Хидроизолацията стои денонощие под вода, преди първата плочка.</p></div></li>
+    <li data-assumed><span>04</span><div><h3>Гаранция</h3><p>5 години за течове, 2 години за плочки и монтаж. С договор.</p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="team"><div class="wrap rail">
+  <div class="head"><div><p class="kicker">Бригадите</p><h2>Една бригада от огледа<br>до последната фуга.</h2></div><p>Който идва на огледа, той прави и ремонта. Избери бригада и виж свободните ѝ дати.</p></div>
+  <div id="people"></div>
+</div></section>
+
+<section class="sec" id="area"><div class="wrap rail">
+  <div class="area">
+    <div>
+      <p class="kicker">Къде работим</p>
+      <h2>Целия Пловдив.</h2>
+      <ul class="hoods" data-assumed><li>Кършияка</li><li>Тракия</li><li>Смирненски</li><li>Каменица</li><li>Христо Ботев</li><li>Център</li><li>Остромила</li><li>Марково, +30 € път</li></ul>
+      <div class="office"><p><b>Офисът</b><br>Кършияка, Пловдив</p><dl id="hours" data-assumed></dl></div>
+    </div>
+    <figure><img loading="lazy" src="assets/img/visit.webp" width="1200" height="900" alt="Майстор нарежда плочки на пода в празно помещение"></figure>
+  </div>
+</div></section>
+
+<section class="sec" id="faq"><div class="wrap rail">
+  <div class="head"><div><p class="kicker">Въпроси</p><h2>Малко яснота,<br>преди да започнем.</h2></div><p>Не намираш отговора? Питай на огледа, той е безплатен.</p></div>
+  <div class="faqsplit"><div class="pills">
+    <details name="q" open><summary>Колко време ще сме без баня?</summary><p>Около 18 работни дни за цялостен ремонт. Тоалетната пускаме временно още на третия ден.</p></details>
+    <details name="q"><summary>Кой купува плочките?</summary><p>Ти избираш, ние купуваме и носим. Ако вече имаш плочки, ги слагаме.</p></details>
+    <details name="q"><summary>Колко капаро взимате?</summary><p data-assumed>30 % при подписване, 40 % след плочките и 30 % при предаване.</p></details>
+    <details name="q"><summary>Какво става, ако се появи теч?</summary><p>Идваме до 48 часа и го оправяме без пари, ако е от нашата работа.</p></details>
+    <details name="q"><summary>Работите ли в събота?</summary><p>Огледи правим и в събота сутрин. Ремонти само в делнични дни, заради съседите.</p></details>
+    <details name="q"><summary>Може ли да живеем вкъщи по време на ремонта?</summary><p>Да. Затваряме банята с найлон и всеки ден чистим след себе си.</p></details>
+  </div>
+  <figure><img loading="lazy" src="assets/img/faq.webp" width="1000" height="812" alt="Готова баня с мраморни плочки, кръгло огледало и душ"></figure></div>
+</div></section>
+
+<section class="sec" id="booking"><div class="wrap rail">
+  <p class="kicker">Онлайн записване</p>
+  <h2 tabindex="-1">Запиши безплатен оглед</h2>
+  <p id="mode"></p>
+  <p id="say" class="unseen" role="status"></p>
+  <div id="calendar"></div>
+  <noscript>Включи JavaScript за достъп до календара.</noscript>
+  <p class="other">Никой ден не ти пасва? <a class="cta" href="mailto:oglead@otves.example">Пиши ни за друг ден</a></p>
+</div></section>
+</main>
+
+<dialog id="with" aria-labelledby="with-name">
+  <div class="who"><figure><img src="data:," width="800" height="898" alt=""></figure><div><h2 id="with-name" tabindex="-1"></h2><p class="role"></p><p class="days"></p></div></div>
+  <div class="with-main"></div>
+  <button type="button" id="with-close" aria-label="Затвори календара"><i></i></button>
+</dialog>
+
+<footer><div class="wrap rail">
+  <p class="big">Покажи ни банята. <em>Ще ти кажем цената.</em></p>
+  <div class="foot">
+    <div>
+      <p>Отвес · офис: Кършияка, Пловдив<br>Пн – Пт 9:00 – 18:00 · Сб 9:00 – 13:00</p>
+      <div class="actions"><a class="cta" href="#booking">Запиши оглед</a><a class="ghost" href="mailto:oglead@otves.example">Пиши ни</a></div>
+    </div>
+    <div class="map">
+      <iframe loading="lazy" title="Карта: Кършияка, Пловдив" src="https://www.google.com/maps?q=%D0%9A%D1%8A%D1%80%D1%88%D0%B8%D1%8F%D0%BA%D0%B0%2C+%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2&amp;z=14&amp;hl=bg&amp;output=embed" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+  <details id="privacy"><summary>Лични данни</summary><p id="policy"></p><p>Картата се зарежда от Google Maps, когато стигнеш до нея. Google получава IP адреса ти.</p></details>
+  <p class="credit">Демо · Elunex · Снимки: Pexels</p>
+</div></footer>
+
+<div class="dock"><a href="#services">Цени</a><a class="cta" href="#booking">Запиши оглед</a></div>
+
+<script src="assets/js/config.js"></script><script src="assets/js/booking-core.js"></script><script src="assets/js/booking-api.js"></script>
+<script src="assets/js/hero-frames.js"></script><script src="assets/js/hero-scrub.js"></script><script src="assets/js/hero-steps.js"></script>
+<script src="assets/js/booking-ui.js"></script><script src="assets/js/site.js"></script>
+</body>
+</html>
