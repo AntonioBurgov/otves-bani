@@ -236,6 +236,9 @@ footer { padding: 80px 0 28px; background: var(--dark); color: #e9e6df; }
 #privacy summary { display: flex; align-items: center; min-height: 52px; cursor: pointer; font-size: 14px; }
 #privacy p { color: #b9b5ab; font-size: 14px; }
 .credit { margin: 16px 0 0; color: #9a978f; font-size: 13px; }
+.credit a { position: relative; color: inherit; font-weight: 600; border: 0; text-decoration: underline; text-underline-offset: 4px; }
+.credit a::after { content: ""; position: absolute; inset: -14px -8px; }   /* a finger-sized target round a small word */
+@media (hover: hover) and (pointer: fine) { .credit a:hover { color: #fff; } }
 
 /* ------------------------------------------------------------ phone bar */
 .dock { position: fixed; inset: auto 0 0; z-index: 9; display: none; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 6% calc(10px + env(safe-area-inset-bottom)); background: var(--dark); color: #fff; translate: 0 140%; transition: translate 280ms var(--out); }
@@ -292,3 +295,16 @@ body { overscroll-behavior-y: none; }
 header.top { transition: translate 450ms cubic-bezier(.22, 1, .36, 1), background-color 200ms ease, color 200ms ease, box-shadow 200ms ease; }
 header.top.away { translate: 0 -100%; }
 @media (prefers-reduced-motion: reduce) { header.top { transition: none; } }
+
+/* Safari paints the strip behind the phone's clock with the header's own colour. Without one it takes a grey from the photo */
+@media (max-width: 1000px) {
+  header.top:not(.solid, .menu-open *) { background: linear-gradient(#18181799, #18181700); }
+  /* over the hero it hides by fading, so its colour stays there */
+  header.top.away:not(.solid) { translate: none; pointer-events: none; }
+  header.top > * { transition: opacity 250ms ease; }
+  header.top.away:not(.solid) > * { opacity: 0; }
+}
+
+/* These headings take focus by script, so a screen reader starts from them. Nobody can act on them: no ring */
+#booking h2:focus, .who h2:focus, #with .who h2:focus:not(:focus-visible) { outline: none !important; }
+.scene .sub { margin-bottom: 18px; }
